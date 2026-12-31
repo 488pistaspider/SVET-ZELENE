@@ -941,5 +941,14 @@ Pri običajnem stiskanju se zaradi hitrega vrtenja ustvari več toplote in oksid
 © 2026 Svet Zelene
 </footer>
 
+<script>
+  document.addEventListener('click', function (e) {
+    if (e.target.closest('a[href^="tel:"]')) {
+      gtag('event', 'phone_click');
+    }
+  });
+  
+</script>
+  
 </body>
 </html>
